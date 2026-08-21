@@ -12,6 +12,10 @@ public class CarroUtil {
 	public List<CarroModel> CarrosMenoresA(List<CarroModel> carros, int modelo) {
 		return carros.stream().filter(c -> c.getModelo()<modelo).toList();
 	}
+
+		public List<CarroModel> CarrosMayoresA(List<CarroModel> carros, int modelo) {
+		return carros.stream().filter(c -> c.getModelo()>modelo).toList();
+	}
 	
 	public CarroModel findById(List<CarroModel> carros, int id) {
 		return carros.stream().filter(c-> c.getId() == id).findFirst().orElse(null);

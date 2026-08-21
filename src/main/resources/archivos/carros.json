@@ -1,1 +1,25 @@
-[{"id":1,"marca":"Toyota","color":"Rojo","modelo":2020},{"id":2,"marca":"Honda","color":"Azul","modelo":2021}]
+[
+  {
+    "idConcesionario": 1,
+    "nombreConcesionario": "Autos UPTC Tunja",
+    "ubicacionConcesionario": "Tunja, Boyacá",
+    "carros": [
+      {
+        "id": 1,
+        "marca": "Toyota",
+        "color": "Rojo",
+        "modelo": 2020,
+        "precio": 85000000.0,
+        "placa": "ABC123"
+      },
+      {
+        "id": 2,
+        "marca": "Honda",
+        "color": "Azul",
+        "modelo": 2021,
+        "precio": 92000000.0,
+        "placa": "XYZ789"
+      }
+    ]
+  }
+]

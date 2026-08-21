@@ -1,5 +1,6 @@
 package co.edu.uptc.proyecto_en_clase.Model;
 
+import java.util.ArrayList;
 import java.util.List;
 
 public class ConcesionarioModel {
@@ -14,6 +15,7 @@ public class ConcesionarioModel {
 		this.idConcesionario = idConcesionario;
 		this.nombreConcesionario = nombreConcesionario;
 		this.ubicacionConcesionario = ubicacionConcesionario;
+		this.carros = new ArrayList<>();
 	}
 
 

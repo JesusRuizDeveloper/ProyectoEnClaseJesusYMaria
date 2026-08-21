@@ -24,9 +24,20 @@ public class ConcesionarioManagement {
     public void agregarConcesionario(ConcesionarioModel c){
         concesionarios.add(c);
     }
+
+    public void cargarDatosJsonMemoria(){
+        this.concesionarios = listarDatos();
+    }
     
     public void agregarCarro(CarroModel carro){
-
+        if(concesionarios.isEmpty()){
+            ConcesionarioModel c = new ConcesionarioModel(0, "Defecto", "Defecto");
+            concesionarios.add(c);
+            c.getCarros().add(carro);
+        } 
+        else{
+            concesionarios.get(0).getCarros().add(carro);
+        }
     }
     
     //metodos que dejo el profe aqui
